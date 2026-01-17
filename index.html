@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management App</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div>
+        <h1>Task Management App</h1>
+    </div>
+
+    <main class="container">
+
+
+        <label for="taskName">Task Name:</label>
+        <input type="text" id="taskInput" name="taskName" placeholder="Enter a Task">
+
+
+
+        <label for="category">Category:</label>
+
+        <select id="inputCategory" name="category">
+            <option value="work">Work</option>
+            <option value="personal">Personal</option>
+            <option value="home">Home</option>
+            <option value="uncategorized">Uncategorized</option>
+        </select>
+
+        <label for="deadline">Deadline:</label>
+        <input type="date" id="inputDeadLine" name="deadline">
+
+        <label for="status">Status:</label>
+        <select name="status" id="inputStatus">
+            <option value="completed">Completed</option>
+            <option value="in progress">In Progress</option>
+            <option value="overdue">Overdue</option>
+        </select>
+
+        <button id="addtask" type="submit">Add Task</button>
+
+        <label for="Filter Tasks:">Filter Tasks</label>
+        <select name="filter" id="filtertask">
+            <option value="All">All</option>
+            <option value="completed=">Completed</option>
+            <option value="in progress">In progress</option>
+            <option value="overdue">Overdue</option>
+        </select>
+
+        <br>
+        <ul id="displayTask">
+            <br>
+
+
+            <script src="app.js"></script>
+    </main>
+
+</body>
+
+</html>
